@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreAIte.art | Digital art studio for living art</title>
+<meta name="description" content="CreAIte.art is a digital art studio working worldwide. We turn paintings, landmarks, brands, pets and love stories into living art: short animated films and prints.">
+<link rel="canonical" href="https://creaiteart.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://creaiteart.com/">
+<meta property="og:title" content="CreAIte.art | Living art, delivered.">
+<meta property="og:description" content="A digital art studio, working worldwide. Paintings, landmarks, brands, pets and love stories, reimagined as living art.">
+<meta property="og:image" content="https://creaiteart.com/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0614">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"CreAIte.art","url":"https://creaiteart.com/","email":"hello@creaiteart.com","slogan":"Living art, delivered.","description":"Digital art studio, working worldwide. We turn paintings, landmarks, brands, pets and love stories into living art.","sameAs":["https://www.instagram.com/creaite.art/"]}
+</script>
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --bg:#0b0614;--bg2:#120a20;--card:#170d28;--line:rgba(255,255,255,.08);
+  --text:#f3eefc;--muted:#a99cc4;--magenta:#ff3dbb;--violet:#8b5cff;--cyan:#38e8ff;--gold:#e8c37a;
+  --radius:18px;--max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.wm{font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.wm .ai{color:var(--cyan);font-feature-settings:"cv08" 1,"ss02" 0}
+.wm .tld{color:var(--muted);font-weight:500}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(60vw 50vw at 85% -10%,rgba(139,92,255,.22),transparent 60%),
+             radial-gradient(50vw 40vw at -10% 30%,rgba(255,61,187,.14),transparent 60%),
+             radial-gradient(40vw 40vw at 60% 110%,rgba(56,232,255,.08),transparent 60%)}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,6,20,.72);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header .wm{font-size:22px;text-decoration:none}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;transition:color .2s}
+nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:12px 22px;transition:transform .2s,box-shadow .2s,background .2s;border:0;cursor:pointer;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--magenta),var(--violet));color:#fff;box-shadow:0 8px 30px -8px rgba(255,61,187,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 36px -8px rgba(255,61,187,.7)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+nav .btn{padding:9px 18px;color:#fff}
+@media(max-width:820px){nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font-size:clamp(40px,6.2vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:750;margin:18px 0 22px}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--magenta),var(--violet) 55%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.facts{display:flex;gap:24px 32px;margin-top:44px;flex-wrap:wrap}
+.facts div{font-size:14px;color:var(--muted)}
+.facts b{display:block;font-size:26px;color:var(--text);letter-spacing:-.02em}
+.reel{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#000;
+  box-shadow:0 40px 120px -30px rgba(139,92,255,.6),0 0 0 1px rgba(255,255,255,.1)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.sound{position:absolute;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.45);backdrop-filter:blur(8px);color:#fff;cursor:pointer;display:grid;place-items:center}
+.sound svg{width:20px;height:20px}
+@media(max-width:900px){.facts div{min-width:0}.facts{gap:20px}.hero .wrap{grid-template-columns:1fr}.hero{padding-top:40px}.reel{width:min(100%,340px)}}
+
+/* sections */
+section{padding:96px 0;scroll-margin-top:64px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+h2{font-size:clamp(32px,4.2vw,52px);letter-spacing:-.03em;line-height:1.05;font-weight:720}
+.sec-head p{color:var(--muted);max-width:30em}
+
+/* work */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chip{font:inherit;font-size:14px;font-weight:500;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:all .2s}
+.chip:hover{color:var(--text);border-color:rgba(255,255,255,.25)}
+.chip[aria-pressed=true]{color:#fff;background:rgba(139,92,255,.22);border-color:rgba(139,92,255,.7)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}}
+.tile{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.tile video,.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(5,2,10,.9));font-size:14px;font-weight:600}
+.tile figcaption span{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.tile.hide{display:none}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.services{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.services{grid-template-columns:1fr}}
+.svc{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:border-color .25s,transform .25s}
+.svc:hover{border-color:rgba(139,92,255,.55);transform:translateY(-3px)}
+.svc .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:rgba(139,92,255,.16);color:var(--cyan);font-size:20px}
+.svc h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+.svc.wide{grid-column:span 1;background:linear-gradient(135deg,rgba(255,61,187,.16),rgba(139,92,255,.16));border-color:rgba(255,61,187,.35);display:flex;flex-direction:column;justify-content:space-between}
+.svc.wide p{color:var(--text);opacity:.85}
+.svc.wide .btn{align-self:flex-start;margin-top:20px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.step{padding:28px;border-top:1px solid rgba(232,195,122,.4)}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;color:var(--gold);font-weight:600;font-size:14px;letter-spacing:.1em;margin-bottom:14px}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px}
+
+/* prints */
+.prints{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.prints{grid-template-columns:repeat(2,1fr)}}
+.prints img{height:auto;border-radius:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.8);transition:transform .3s}
+.prints img:hover{transform:translateY(-4px) rotate(-.4deg)}
+.sizes{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.sizes span{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--muted)}
+
+/* contact */
+.contact{text-align:center;padding:120px 0}
+.contact .box{border:1px solid var(--line);border-radius:28px;padding:72px 24px;background:radial-gradient(70% 120% at 50% 0%,rgba(139,92,255,.25),transparent 70%),var(--bg2)}
+.contact h2{max-width:14em;margin:0 auto 18px}
+.contact p{color:var(--muted);max-width:34em;margin:0 auto}
+.contact .cta{justify-content:center}
+.mail{display:inline-block;margin-top:26px;font-size:clamp(20px,3vw,28px);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(56,232,255,.5);color:var(--cyan)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--text)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.svc,.btn,.prints img{transition:none}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="wm" aria-label="CreAIte.art home">Cre<span class="ai">AI</span>te<span class="tld">.art</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#prints">Prints</a>
+      <a href="#contact" class="btn btn-primary">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Digital art studio · Working worldwide</span>
+        <h1>Your world, reimagined as <em>living art.</em></h1>
+        <p class="lead">We turn paintings, landmarks, brands, pets and love stories into short animated artworks you can share, and prints you can hang on the wall.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Start a commission</a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
+        </div>
+        <div class="facts">
+          <div><b>100+</b>art techniques</div>
+          <div><b>150+</b>artworks made</div>
+          <div><b>4K</b>print-ready files</div>
+        </div>
+      </div>
+      <div class="reel reveal">
+        <video id="reel" src="media/showreel.mp4" poster="media/showreel.jpg" muted loop playsinline preload="metadata" aria-label="CreAIte.art showreel"></video>
+        <button class="sound" id="sound" aria-label="Turn sound on">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path id="wave" d="m23 9-6 6M17 9l6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Selected work</h2>
+        <p>Every piece is built in front of you: stitch by stitch, tile by tile, stroke by stroke.</p>
+      </div>
+      <div class="chips reveal" role="group" aria-label="Filter work">
+        <button class="chip" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" data-f="masterpieces" aria-pressed="false">Masterpieces</button>
+        <button class="chip" data-f="landmarks" aria-pressed="false">Landmarks</button>
+        <button class="chip" data-f="pets" aria-pressed="false">Pets</button>
+        <button class="chip" data-f="love" aria-pressed="false">Love stories</button>
+        <button class="chip" data-f="logos" aria-pressed="false">Logo reveals</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What we make</h2>
+        <p>Short films for social, screens and gifts, delivered vertical, square or wide, plus matching print files.</p>
+      </div>
+      <div class="services">
+        <div class="svc reveal"><div class="ic">✦</div><h3>Masterpieces rebuilt</h3><p>Famous paintings remade in a new technique: mosaic, cross-stitch, stained glass, neon, knitting and more.</p></div>
+        <div class="svc reveal"><div class="ic">♥&#xFE0E;</div><h3>Pets as masterpieces</h3><p>Send one photo of your pet and we turn them into a living portrait in oil, glass, yarn or gold.</p></div>
+        <div class="svc reveal"><div class="ic">∞</div><h3>Love stories</h3><p>Your first dance, proposal or wedding day as a work of art. A gift that moves.</p></div>
+        <div class="svc reveal"><div class="ic">◎</div><h3>Logo reveals</h3><p>Your brand mark revealed through an art technique, for intros, screens, events and social.</p></div>
+        <div class="svc reveal"><div class="ic">▣</div><h3>Places and venues</h3><p>Hotels, restaurants and cities turned into seasonal living art for screens and campaigns.</p></div>
+        <div class="svc wide reveal"><div><h3>Have an idea?</h3><p>Tell us the subject and the feeling. We'll suggest the technique.</p></div><a class="btn btn-primary" href="#contact">Get a quote</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2>How it works</h2></div>
+      <div class="steps">
+        <div class="step reveal"><h3>Tell us your story</h3><p>A photo, a place, a logo or a painting you love, and where it will be shown.</p></div>
+        <div class="step reveal"><h3>We build the art</h3><p>We pick the technique and animate the transformation, with music timed to the moments that matter.</p></div>
+        <div class="step reveal"><h3>Living art, delivered</h3><p>You get the finished film in the formats you need, plus 4K print files ready to frame.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prints">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Prints to keep</h2>
+        <p>Every artwork also exists as a still: a 4K file and a framed-style A3 print at 300 dpi.</p>
+      </div>
+      <div class="prints">
+        <img class="reveal" src="media/print-kiss.jpg" alt="The Kiss rebuilt in gold mosaic, framed print" loading="lazy" width="700" height="990">
+        <img class="reveal" src="media/print-fuji.jpg" alt="Mount Fuji as a woodblock print, framed" loading="lazy" width="700" height="990">
+        <img class="reveal" src="media/print-newyork.jpg" alt="New York in stained glass, framed print" loading="lazy" width="700" height="990">
+        <img class="reveal" src="media/print-starry.jpg" alt="The Starry Night rebuilt in neon, framed print" loading="lazy" width="700" height="990">
+      </div>
+      <div class="sizes reveal"><span>A4</span><span>A3</span><span>A2</span><span>4K digital file</span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="box reveal">
+        <span class="eyebrow">Commissions open</span>
+        <h2 style="margin-top:16px">Art you don't just see. You experience.</h2>
+        <p>Tell us what you'd like to bring to life. We usually reply quickly, wherever you are.</p>
+        <a class="mail" href="mailto:hello@creaiteart.com?subject=Commission%20enquiry">hello@creaiteart.com</a>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:hello@creaiteart.com?subject=Commission%20enquiry">Email us</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/creaite.art/" target="_blank" rel="noopener">Instagram @creaite.art</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span class="wm">Cre<span class="ai">AI</span>te<span class="tld">.art</span></span> · Living art, delivered.</span>
+    <span>© <span id="yr">2026</span> CreAIte.art · <a href="mailto:hello@creaiteart.com">hello@creaiteart.com</a></span>
+  </div>
+</footer>
+
+<script>
+const WORK=[
+ ["starry-night-neon","The Starry Night","in neon","masterpieces"],
+ ["sydney-opera-house-neon","Sydney Opera House","in neon light","landmarks"],
+ ["biscuit-oil-impasto","Biscuit","oil impasto portrait","pets"],
+ ["sofia-marco-gold-mosaic","Sofia & Marco","first dance in gold","love"],
+ ["the-kiss-gold-mosaic","The Kiss","in gold mosaic","masterpieces"],
+ ["eiffel-tower-puzzle","Eiffel Tower","as a jigsaw","landmarks"],
+ ["mango-knitting","Mango","knitted in yarn","pets"],
+ ["logo-reveals","Logo reveals","26 techniques, A to Z","logos"],
+ ["great-wave-cross-stitch","The Great Wave","in cross-stitch","masterpieces"],
+ ["taj-mahal-henna-gold","Taj Mahal","in henna gold","landmarks"],
+ ["paco-stained-glass","Paco","in stained glass","pets"],
+ ["anna-tom-stained-glass","Anna & Tom","in stained glass","love"]
+];
+const grid=document.getElementById('grid');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+WORK.forEach(([id,t,s,c])=>{
+  const f=document.createElement('figure');f.className='tile reveal';f.dataset.c=c;
+  f.innerHTML=`<video muted loop playsinline preload="none" poster="media/${id}.jpg" data-src="media/${id}.mp4" aria-label="${t} ${s}"></video><figcaption>${t}<span>${s}</span></figcaption>`;
+  grid.appendChild(f);
+});
+// play tiles only while visible
+const vio=new IntersectionObserver(es=>es.forEach(e=>{
+  const v=e.target;
+  if(e.isIntersecting){ if(reduce) return; if(!v.src) v.src=v.dataset.src; v.play().catch(()=>{}); }
+  else v.pause();
+}),{threshold:.35});
+grid.querySelectorAll('video').forEach(v=>vio.observe(v));
+// filters
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  grid.querySelectorAll('.tile').forEach(t=>t.classList.toggle('hide',f!=='all'&&t.dataset.c!==f));
+}));
+// showreel
+const reel=document.getElementById('reel'),snd=document.getElementById('sound');
+if(!reduce){new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?reel.play().catch(()=>{}):reel.pause()),{threshold:.3}).observe(reel);}
+snd.addEventListener('click',()=>{
+  reel.muted=!reel.muted; if(!reel.muted){reel.play();}
+  snd.setAttribute('aria-label',reel.muted?'Turn sound on':'Turn sound off');
+  document.getElementById('wave').setAttribute('d',reel.muted?'m23 9-6 6M17 9l6 6':'M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14');
+});
+// reveal on scroll
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>rio.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
