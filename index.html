@@ -13,7 +13,10 @@
 <meta property="og:image" content="https://creaiteart.com/media/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0614">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"CreAIte.art","url":"https://creaiteart.com/","email":"hello@creaiteart.com","slogan":"Living art, delivered.","description":"Digital art studio, working worldwide. We turn paintings, landmarks, brands, pets and love stories into living art.","sameAs":["https://www.instagram.com/creaite.art/"]}
@@ -42,7 +45,8 @@ img,video{display:block;max-width:100%}
 /* nav */
 header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,6,20,.72);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-header .wm{font-size:22px;text-decoration:none}
+header .logo{display:block;line-height:0}header .logo img{height:48px;width:auto}
+.foot-brand{display:flex;align-items:center;gap:14px}.foot-brand img{height:34px;width:auto}
 nav{display:flex;gap:28px;align-items:center}
 nav a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;transition:color .2s}
 nav a:hover{color:var(--text)}
@@ -143,7 +147,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
 
 <header>
   <div class="wrap">
-    <a href="#top" class="wm" aria-label="CreAIte.art home">Cre<span class="ai">AI</span>te<span class="tld">.art</span></a>
+    <a href="#top" class="logo" aria-label="CreAIte.art home"><picture><source srcset="media/logo.webp" type="image/webp"><img src="media/logo.png" alt="CreAIte.art" width="326" height="96"></picture></a>
     <nav>
       <a href="#work">Work</a>
       <a href="#services">Services</a>
@@ -259,7 +263,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
 
 <footer>
   <div class="wrap">
-    <span><span class="wm">Cre<span class="ai">AI</span>te<span class="tld">.art</span></span> · Living art, delivered.</span>
+    <span class="foot-brand"><picture><source srcset="media/logo-sm.webp" type="image/webp"><img src="media/logo-sm.png" alt="CreAIte.art" width="217" height="64"></picture>Living art, delivered.</span>
     <span>© <span id="yr">2026</span> CreAIte.art · <a href="mailto:hello@creaiteart.com">hello@creaiteart.com</a></span>
   </div>
 </footer>
